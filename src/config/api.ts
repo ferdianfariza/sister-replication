@@ -4,7 +4,7 @@
 // ============================================================
 // 🔧 UBAH INI SAJA UNTUK SWITCH ANTARA LOCAL DAN VPS
 // ============================================================
-const ENV = 'LOCAL' as 'LOCAL' | 'VPS';
+const ENV = 'VPS' as 'LOCAL' | 'VPS';
 const VPS_IP = '157.10.252.190'; // Ganti dengan IP VPS kamu
 // ============================================================
 
